@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tangsang Rai — Developer portfolio. Projects, skills, and education.">
+  <title>Tangsang Rai | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="#home" class="logo">Tangsang<span class="logo-dot">.</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#contact" class="nav-link nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-image-wrap">
+          <div class="hero-image-ring">
+            <img id="profile-avatar" src="assets/images/profile/img1.jpg" alt="Portrait of Tangsang Rai" class="hero-image">
+          </div>
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1 class="hero-title"><span id="profile-name">Tangsang Rai</span></h1>
+          <p class="hero-subtitle">I'm a <span class="accent" id="profile-tagline">Developer</span></p>
+          <p class="hero-bio" id="profile-bio">
+            I'm a BCA student, a passionate learner, and always eager to learn new things.
+            I'm currently learning web development and have a keen interest in programming.
+          </p>
+          <div class="social-icons" id="social-icons">
+            <!-- rendered by JS -->
+          </div>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Hire Me <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a href="#projects" class="btn btn-outline">See My Work</a>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#skills" aria-label="Scroll to skills">
+        <span>Scroll</span>
+        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <p class="section-kicker">What I work with</p>
+        <h2 class="section-title">My <span class="accent">Skills</span></h2>
+        <p class="section-lead">Tools and technologies I use to bring ideas to life.</p>
+        <div class="skills-grid" id="skills-grid">
+          <!-- rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="section-kicker">Things I've built</p>
+        <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+        <p class="section-lead">A selection of projects I've worked on — from games to web apps.</p>
+        <div class="projects-grid" id="projects-grid">
+          <!-- rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <p class="section-kicker">Where I've learned</p>
+        <h2 class="section-title">My <span class="accent">Education</span></h2>
+        <p class="section-lead">The academic path that's shaping my foundation.</p>
+        <div class="education-list" id="education-list">
+          <!-- rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-contact" id="contact">
+      <div class="container container-narrow">
+        <p class="section-kicker">Let's talk</p>
+        <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+        <p class="section-lead">Have a project in mind or just want to say hi? Drop a message.</p>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <label class="field">
+              <span class="field-label">Your Name</span>
+              <input type="text" name="name" id="contact-name" placeholder="John Doe" required autocomplete="name">
+            </label>
+            <label class="field">
+              <span class="field-label">Your Email</span>
+              <input type="email" name="email" id="contact-email" placeholder="john@example.com" required autocomplete="email">
+            </label>
+          </div>
+          <label class="field">
+            <span class="field-label">Your Message</span>
+            <textarea name="message" id="contact-message" rows="5" placeholder="Tell me about your idea..." required></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="contact-submit">
+              <span class="btn-text">Send Message</span>
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+            </button>
+            <!-- <p class="form-note" id="form-note">This will open your mail app with the message ready to send.</p> -->
+          </div>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">Tangsang<span class="accent">.</span></p>
+      <p class="footer-copy">&copy; <span id="footer-year"></span> Tangsang Rai. Built with HTML, CSS & JS with a little stubbornness.</p>
+      <div class="footer-socials" id="footer-socials">
+        <!-- rendered by JS -->
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="https://kit.fontawesome.com/8a72c67403.js" crossorigin="anonymous"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+{
+  "profile": {
+    "name": "Tangsang Rai",
+    "tagline": "Developer",
+    "bio": "I'm a BCA student, a passionate learner, and always eager to learn new things. I'm currently learning web development and have a keen interest in programming.",
+    "avatar": "assets/images/profile/img1.jpg",
+    "location": "",
+    "email": "tangsangrai2@gmail.com",
+    "resume": "",
+    "socials": {
+      "github": "https://github.com/TangsangR",
+      "telegram": "https://t.me/Tangsang002",
+      "instagram": "https://www.instagram.com/tangsangrai02",
+      "linkedin": ""
+    }
+  },
+  "skills": [
+    {
+      "name": "HTML",
+      "icon": "fa-brands fa-html5"
+    },
+    {
+      "name": "CSS",
+      "icon": "fa-brands fa-css3-alt"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "fa-brands fa-js"
+    },
+    {
+      "name": "Java",
+      "icon": "fa-brands fa-java"
+    },
+    {
+      "name": "Python",
+      "icon": "fa-brands fa-python"
+    },
+    {
+      "name": "PHP",
+      "icon": "fa-brands fa-php"
+    },
+    {
+      "name": "C",
+      "icon": "C"
+    },
+    {
+      "name": "C++",
+      "icon": "C++"
+    },
+    {
+      "name": "C#",
+      "icon": "C#"
+    }
+  ],
+  "education": [
+    {
+      "title": "Bachelor of Computer Applications (BCA)",
+      "place": "",
+      "period": "Present",
+      "description": "Currently pursuing BCA."
+    },
+    {
+      "title": "High School",
+      "place": "",
+      "period": "Completed",
+      "description": "Completed high school with a strong academic performance."
+    }
+  ],
+  "projects": [
+    {
+      "title": "AnimeRacer",
+      "description": "A cel-shaded street racer built for fun and practice in C++17 and OpenGL.",
+      "image": "",
+      "link": "https://github.com/TangsangR/AnimeRacer",
+      "tags": [
+        "C++",
+        "OpenGL",
+        "Game Dev"
+      ]
+    },
+    {
+      "title": "Java Games Collection",
+      "description": "A growing collection of handcrafted Java desktop games, built one experiment at a time.",
+      "image": "",
+      "link": "https://github.com/TangsangR/JavaGAmesCollection",
+      "tags": [
+        "Java",
+        "Swing",
+        "Games"
+      ]
+    },
+    {
+      "title": "Realtime Chat",
+      "description": "Real-time chat with rooms, themes, and multiplayer games built in.",
+      "image": "",
+      "link": "https://github.com/TangsangR/Realtime_chat",
+      "tags": [
+        "JavaScript",
+        "Realtime",
+        "Web App"
+      ]
+    },
+    {
+      "title": "Simple Text Writer",
+      "description": "A simple Java text editor inspired by Notepad, built and improved one feature at a time.",
+      "image": "",
+      "link": "https://github.com/TangsangR/Simple-text-writer",
+      "tags": [
+        "Java",
+        "Desktop App",
+        "Text Editor"
+      ]
+    }
+  ]
+}

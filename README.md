@@ -1,46 +1,53 @@
-# tr2portfolio.github.io
+﻿# Portfolio
 
-# 🌟 My Portfolio Website
+Personal portfolio website for **Tangsang Rai** — a simple, fast, static site with a private dashboard for managing content.
 
-Welcome, traveler of the web!  
-Here lies the beating heart of my craft — a personal portfolio website, woven carefully with the threads of **HTML** and **CSS**. No heavy frameworks, no unnecessary clutter — just the honest weave of structure and style, as it has been done since the early days of the web.
+## What’s inside
 
-## 📜 About This Project
+- `index.html` — public portfolio (renders from `data.json`)
+- `style.css` / `app.js` — portfolio styling and rendering logic
+- `data.json` — single source of truth for profile, skills, projects, and education
+- `dashboard.html` / `dashboard.css` / `dashboard.js` — private dashboard UI
+- `api/auth.js` / `api/save.js` — Vercel serverless functions for password auth + publishing to GitHub
 
-This portfolio is a **showcase of my journey** — a growing testament to my skills, creativity, and evolving path in web development.  
-It features:
+## How it works
 
-- ✏️ Clean, semantic **HTML** for structure and soul
-- 🎨 Elegant **CSS** for style, grace, and responsive beauty
-- 🌿 A minimalist, timeless design philosophy: "Less, but better."
-- 📱 Responsive layout — looks good on mobile, tablet, or the mighty desktop
+The public site loads `data.json` and renders:
+- profile + social links
+- skills (with Font Awesome icons)
+- projects
+- education
 
-The goal was simple yet bold:  
-To **create something beautiful with just the basics**, proving that mastery of fundamentals can outshine the loudest of trends.
+The dashboard (`/dashboard.html`) lets you edit that content and **Publish** it. Publishing calls the Vercel API, which commits the updated `data.json` to GitHub. Vercel then redeploys automatically.
 
-## 🚀 Live Preview
-🔗 [View it here!](#) *(https://tangsangr.github.io/tr2portfolio.github.io/Portfolio.html)*
+## Vercel setup (Option 1: auto-publish)
 
-## 🛠️ Built With
+1. Import this repo into Vercel and deploy.
+2. In Vercel **Project Settings → Environment Variables**, add:
+   - `DASHBOARD_PASSWORD` — a strong password only you know
+   - `GITHUB_TOKEN` — a GitHub fine-grained PAT with **Contents: Read & write** for this repo
+   - `GITHUB_REPO` — `TangsangR/tangsangrai_portfolio` (optional; also configurable in dashboard)
+3. Redeploy once so env vars are available.
+4. Open `/dashboard.html`, log in, edit content, and click **Publish changes**.
 
-- HTML5
-- CSS3
-- Ancient patience and modern dreams
+## Local preview
 
-## 📚 Lessons Learned
+Because the site fetches `data.json`, preview it with a local server (not `file://`):
 
-Through this project, I embraced the eternal truth:  
-**Mastery begins with fundamentals.**  
-In a world that chases shiny tools and fast fame, I chose to slow down, build from the roots, and honor the old ways of coding — clean, accessible, human-friendly websites.
+```bash
+npx serve .
+```
 
-## 🎯 Future Improvements
+Then open the shown URL (and `/dashboard.html` for the dashboard).
 
-- Adding JavaScript interactivity (the spice of life!)
-- Building a blog section to share my journey and insights
-- Continuing to polish and perfect, as the craftsman never truly finishes his masterpiece
+## Notes
 
-## 🏷️ Tags
+- The dashboard password and GitHub token are **never** stored in this repo.
+- For local dashboard UI testing (no Vercel API), you can set a local password in the browser console:
+  `localStorage.setItem("PORTFOLIO_DASH_LOCAL_PW", "your-password")`
 
-`#Portfolio` `#HTML` `#CSS` `#WebDevelopment` `#MinimalDesign` `#Craftsmanship`
+## Built with
 
----
+- HTML, CSS, vanilla JavaScript
+- Font Awesome icons
+- Vercel serverless functions (for the dashboard publish flow)

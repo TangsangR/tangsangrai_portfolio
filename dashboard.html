@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Portfolio Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+<body class="dashboard-body">
+  <div class="dash-bg" aria-hidden="true"></div>
+
+  <!-- AUTH GATE -->
+  <div class="auth-gate" id="auth-gate">
+    <div class="auth-card">
+      <p class="section-kicker">Private</p>
+      <h1 class="auth-title">Portfolio <span class="accent">Dashboard</span></h1>
+      <p class="auth-sub">Sign in to manage your skills, projects, and education. Changes publish to your live site.</p>
+      <form id="login-form" class="auth-form">
+        <label class="field">
+          <span class="field-label">Dashboard password</span>
+          <input type="password" id="login-password" autocomplete="current-password" placeholder="Enter your password" required>
+        </label>
+        <p class="form-status" id="login-status" role="status" aria-live="polite"></p>
+        <button type="submit" class="btn btn-primary btn-full" id="login-btn">
+          <span>Unlock Dashboard</span>
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </button>
+      </form>
+      <p class="auth-note"><i class="fa-solid fa-lock" aria-hidden="true"></i> Password is verified by your Vercel server function (not stored in this page).</p>
+      <a class="auth-back" href="index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to portfolio</a>
+    </div>
+  </div>
+
+  <!-- DASHBOARD APP -->
+  <div class="dash-app hidden" id="dash-app">
+    <header class="dash-header">
+      <div class="dash-header-left">
+        <a class="logo" href="index.html">Tangsang<span class="logo-dot">.</span></a>
+        <span class="dash-badge">Dashboard</span>
+      </div>
+      <div class="dash-header-right">
+        <a class="btn btn-ghost btn-sm" href="index.html" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> View site
+        </a>
+        <button class="btn btn-ghost btn-sm" id="logout-btn" type="button">
+          <i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i> Log out
+        </button>
+      </div>
+    </header>
+
+    <div class="dash-layout">
+      <aside class="dash-sidebar">
+        <p class="dash-sidebar-label">Content</p>
+        <button class="dash-tab active" data-tab="profile"><i class="fa-solid fa-user" aria-hidden="true"></i> Profile</button>
+        <button class="dash-tab" data-tab="skills"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Skills</button>
+        <button class="dash-tab" data-tab="projects"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Projects</button>
+        <button class="dash-tab" data-tab="education"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Education</button>
+        <div class="dash-sidebar-divider"></div>
+        <p class="dash-sidebar-label">Publish</p>
+        <button class="dash-tab" data-tab="settings"><i class="fa-solid fa-gear" aria-hidden="true"></i> Settings & Publish</button>
+      </aside>
+
+      <main class="dash-main">
+        <div class="dash-topbar">
+          <div>
+            <p class="section-kicker" id="panel-kicker">Manage</p>
+            <h2 class="dash-title" id="panel-title">Profile</h2>
+          </div>
+          <div class="dash-topbar-actions">
+            <button class="btn btn-ghost btn-sm" id="reload-btn" type="button" title="Reload from data.json">
+              <i class="fa-solid fa-rotate" aria-hidden="true"></i> Reload
+            </button>
+            <button class="btn btn-primary btn-sm" id="publish-btn" type="button" title="Save and publish to GitHub">
+              <i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i> Publish changes
+            </button>
+          </div>
+        </div>
+
+        <div class="dash-status-bar" id="dash-status" role="status" aria-live="polite"></div>
+
+        <!-- PROFILE PANEL -->
+        <section class="dash-panel" id="panel-profile">
+          <div class="panel-card">
+            <h3 class="panel-card-title">Basic info</h3>
+            <div class="form-grid">
+              <label class="field">
+                <span class="field-label">Full name</span>
+                <input type="text" id="profile-name" placeholder="Tangsang Rai">
+              </label>
+              <label class="field">
+                <span class="field-label">Tagline / role</span>
+                <input type="text" id="profile-tagline" placeholder="Developer">
+              </label>
+              <label class="field field-full">
+                <span class="field-label">Bio</span>
+                <textarea id="profile-bio" rows="4" placeholder="A short intro about you..."></textarea>
+              </label>
+              <label class="field">
+                <span class="field-label">Avatar image path/URL</span>
+                <input type="text" id="profile-avatar" placeholder="assets/images/profile/img1.jpg">
+                <span class="field-hint">Use a file in the repo (e.g. <code>assets/images/profile/img1.jpg</code>) or an https URL.</span>
+              </label>
+              <label class="field">
+                <span class="field-label">Contact email (for mailto)</span>
+                <input type="email" id="profile-email" placeholder="you@example.com">
+              </label>
+            </div>
+          </div>
+          <div class="panel-card">
+            <h3 class="panel-card-title">Social links</h3>
+            <div class="form-grid">
+              <label class="field">
+                <span class="field-label"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</span>
+                <input type="url" id="social-github" placeholder="https://github.com/yourname">
+              </label>
+              <label class="field">
+                <span class="field-label"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn</span>
+                <input type="url" id="social-linkedin" placeholder="https://linkedin.com/in/yourname">
+              </label>
+              <label class="field">
+                <span class="field-label"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram</span>
+                <input type="url" id="social-instagram" placeholder="https://instagram.com/yourname">
+              </label>
+              <label class="field">
+                <span class="field-label"><i class="fa-brands fa-telegram" aria-hidden="true"></i> Telegram</span>
+                <input type="url" id="social-telegram" placeholder="https://t.me/yourname">
+              </label>
+            </div>
+          </div>
+        </section>
+
+        <!-- SKILLS PANEL -->
+        <section class="dash-panel hidden" id="panel-skills">
+          <div class="panel-card">
+            <div class="panel-card-head">
+              <div>
+                <h3 class="panel-card-title">Skills</h3>
+                <p class="panel-card-sub">Add skills with a Font Awesome icon class. They appear on your portfolio instantly after publish.</p>
+              </div>
+              <button class="btn btn-primary btn-sm" id="add-skill-btn" type="button"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add skill</button>
+            </div>
+            <div class="items-list" id="skills-list"></div>
+          </div>
+          <div class="panel-card panel-card-muted">
+            <h3 class="panel-card-title">Icon help</h3>
+            <p class="panel-card-sub">Use a Font Awesome class like <code>fa-brands fa-react</code>, <code>fa-brands fa-python</code>, or <code>fa-solid fa-database</code>. Browse icons at <a href="https://fontawesome.com/search?o=r&m=free" target="_blank" rel="noopener noreferrer">fontawesome.com/search (free)</a>. You can also paste an image URL or a short text label (e.g. <code>C++</code>).</p>
+          </div>
+        </section>
+
+        <!-- PROJECTS PANEL -->
+        <section class="dash-panel hidden" id="panel-projects">
+          <div class="panel-card">
+            <div class="panel-card-head">
+              <div>
+                <h3 class="panel-card-title">Projects</h3>
+                <p class="panel-card-sub">Showcase what you've built. Add a link, tags, and an optional image.</p>
+              </div>
+              <button class="btn btn-primary btn-sm" id="add-project-btn" type="button"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add project</button>
+            </div>
+            <div class="items-list" id="projects-list"></div>
+          </div>
+        </section>
+
+        <!-- EDUCATION PANEL -->
+        <section class="dash-panel hidden" id="panel-education">
+          <div class="panel-card">
+            <div class="panel-card-head">
+              <div>
+                <h3 class="panel-card-title">Education</h3>
+                <p class="panel-card-sub">Your academic background and learning milestones.</p>
+              </div>
+              <button class="btn btn-primary btn-sm" id="add-education-btn" type="button"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add education</button>
+            </div>
+            <div class="items-list" id="education-list"></div>
+          </div>
+        </section>
+
+        <!-- SETTINGS / PUBLISH PANEL -->
+        <section class="dash-panel hidden" id="panel-settings">
+          <div class="panel-card">
+            <h3 class="panel-card-title">Publish to GitHub</h3>
+            <p class="panel-card-sub">This saves <code>data.json</code> to your GitHub repo through the Vercel API route, then Vercel redeploys automatically. Your GitHub token and password stay on the server (environment variables) — never in this page.</p>
+            <div class="form-grid">
+              <label class="field">
+                <span class="field-label">GitHub owner</span>
+                <input type="text" id="cfg-owner" placeholder="TangsangR">
+              </label>
+              <label class="field">
+                <span class="field-label">Repository</span>
+                <input type="text" id="cfg-repo" placeholder="tangsangrai_portfolio">
+              </label>
+              <label class="field">
+                <span class="field-label">Branch</span>
+                <input type="text" id="cfg-branch" placeholder="main">
+              </label>
+              <label class="field">
+                <span class="field-label">File path</span>
+                <input type="text" id="cfg-path" placeholder="data.json">
+              </label>
+            </div>
+            <div class="settings-actions">
+              <button class="btn btn-primary" id="publish-btn-settings" type="button">
+                <i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i> Publish to GitHub
+              </button>
+              <span class="field-hint">Uses the password you logged in with.</span>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <h3 class="panel-card-title">Local backup</h3>
+            <p class="panel-card-sub">Export your content as JSON, or import a previously saved file. Useful as a backup or for manual edits.</p>
+            <div class="settings-actions">
+              <button class="btn btn-outline btn-sm" id="export-btn" type="button"><i class="fa-solid fa-download" aria-hidden="true"></i> Export data.json</button>
+              <label class="btn btn-ghost btn-sm file-btn">
+                <i class="fa-solid fa-upload" aria-hidden="true"></i> Import JSON
+                <input type="file" id="import-input" accept="application/json,.json" hidden>
+              </label>
+            </div>
+          </div>
+
+          <div class="panel-card panel-card-muted">
+            <h3 class="panel-card-title">Vercel setup (one-time)</h3>
+            <ol class="setup-list">
+              <li>Import this GitHub repo into <strong>Vercel</strong> and deploy.</li>
+              <li>In Vercel project settings → <strong>Environment Variables</strong>, add:
+                <ul>
+                  <li><code>DASHBOARD_PASSWORD</code> — a strong password only you know</li>
+                  <li><code>GITHUB_TOKEN</code> — a GitHub fine-grained token with <em>Contents: Read &amp; write</em> access to this repo</li>
+                  <li><code>GITHUB_REPO</code> — <code>TangsangR/tangsangrai_portfolio</code> (optional; can also be set here)</li>
+                </ul>
+              </li>
+              <li>Redeploy once so the env vars are available.</li>
+              <li>Open <code>/dashboard.html</code>, log in, edit, and hit <strong>Publish changes</strong>.</li>
+            </ol>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://kit.fontawesome.com/8a72c67403.js" crossorigin="anonymous"></script>
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>
