@@ -7,7 +7,7 @@
   <em>Building clean, fast, and personal web experiences — one project at a time.</em>
 </p>
 
-<a href="https://tangsangrai-portfolio.vercel.app">
+<a href="https://tangsangraiportfolio.vercel.app">
   <img src="https://img.shields.io/badge/LIVE_DEMO-VISIT_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
 </a>
 <a href="#-featured-projects">
@@ -20,7 +20,7 @@
 <br />
 <br />
 
-<img src="https://placehold.co/1200x630/0b0b0f/c44bc2?text=Tangsang+Rai+%7C+Portfolio&font=poppins" alt="Tangsang Rai Portfolio Preview" width="100%" />
+<img src="https://placehold.co/1200x260/0b0b0f/c44bc2?text=Tangsang+Rai+%7C+Portfolio&font=poppins" alt="Tangsang Rai Portfolio Preview" width="100%" style="max-width: 900px; border-radius: 10px;" />
 
 </div>
 
@@ -120,7 +120,7 @@ Then open the local URL shown in your terminal.
 
 Open to learning, building, and collaborating on cool stuff.
 
-- **Portfolio:** [tangsangrai-portfolio.vercel.app](https://tangsangrai-portfolio.vercel.app)
+- **Portfolio:** [tangsangraiportfolio.vercel.app](https://tangsangraiportfolio.vercel.app)
 - **GitHub:** [@TangsangR](https://github.com/TangsangR)
 - **Telegram:** [@Tangsang002](https://t.me/Tangsang002)
 - **Instagram:** [@tangsangrai02](https://www.instagram.com/tangsangrai02)
