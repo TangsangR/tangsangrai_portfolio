@@ -1,53 +1,53 @@
-﻿# Portfolio
+﻿# tangsangrai_portfolio
 
-Personal portfolio website for **Tangsang Rai** — a simple, fast, static site with a private dashboard for managing content.
+# Hey, I'm Tangsang.
 
-## What’s inside
+This is my corner of the internet — a personal portfolio built from scratch, kept simple on purpose, and made to grow with me.
 
-- `index.html` — public portfolio (renders from `data.json`)
-- `style.css` / `app.js` — portfolio styling and rendering logic
-- `data.json` — single source of truth for profile, skills, projects, and education
-- `dashboard.html` / `dashboard.css` / `dashboard.js` — private dashboard UI
-- `api/auth.js` / `api/save.js` — Vercel serverless functions for password auth + publishing to GitHub
+No bloated frameworks. No noise. Just **HTML, CSS, and JavaScript** doing the heavy lifting, with a little personality on top.
+
+## What's this?
+
+A portfolio that actually represents me — my skills, the stuff I've built, and where I'm headed.
+
+- **Clean, responsive design** — dark, purple, and easy on the eyes
+- **Data-driven content** — skills, projects, and education live in one `data.json` file
+- **Built to be updated** — I can add new skills, projects, and education as I grow (without rewriting the whole site)
+- **A private dashboard** — because manually editing JSON is not the vibe every time
+
+## What's inside
+
+```text
+.
+├─ index.html              # the portfolio
+├─ dashboard.html          # private dashboard (for me)
+├─ data.json               # all the content lives here
+├─ api/                    # serverless functions for dashboard publish
+└─ assets/
+   ├─ css/                 # styles
+   ├─ js/                  # portfolio + dashboard logic
+   └─ images/
+      ├─ bg/               # background images
+      └─ profile/          # profile picture
+```
 
 ## How it works
 
-The public site loads `data.json` and renders:
-- profile + social links
-- skills (with Font Awesome icons)
-- projects
-- education
+The site reads from `data.json` and renders everything on the page — profile, socials, skills, projects, and education.
 
-The dashboard (`/dashboard.html`) lets you edit that content and **Publish** it. Publishing calls the Vercel API, which commits the updated `data.json` to GitHub. Vercel then redeploys automatically.
-
-## Vercel setup (Option 1: auto-publish)
-
-1. Import this repo into Vercel and deploy.
-2. In Vercel **Project Settings → Environment Variables**, add:
-   - `DASHBOARD_PASSWORD` — a strong password only you know
-   - `GITHUB_TOKEN` — a GitHub fine-grained PAT with **Contents: Read & write** for this repo
-   - `GITHUB_REPO` — `TangsangR/tangsangrai_portfolio` (optional; also configurable in dashboard)
-3. Redeploy once so env vars are available.
-4. Open `/dashboard.html`, log in, edit content, and click **Publish changes**.
-
-## Local preview
-
-Because the site fetches `data.json`, preview it with a local server (not `file://`):
-
-```bash
-npx serve .
-```
-
-Then open the shown URL (and `/dashboard.html` for the dashboard).
-
-## Notes
-
-- The dashboard password and GitHub token are **never** stored in this repo.
-- For local dashboard UI testing (no Vercel API), you can set a local password in the browser console:
-  `localStorage.setItem("PORTFOLIO_DASH_LOCAL_PW", "your-password")`
+When I want to add something new, I use the dashboard, hit publish, and the site updates. Simple.
 
 ## Built with
 
-- HTML, CSS, vanilla JavaScript
-- Font Awesome icons
-- Vercel serverless functions (for the dashboard publish flow)
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Font Awesome
+- Vercel
+
+## A little note
+
+This started as a basic HTML/CSS portfolio and turned into something I can actually keep building on. Still learning, still shipping, still improving.
+
+---
+Made by **Tangsang Rai**.
