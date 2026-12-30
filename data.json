@@ -66,14 +66,14 @@
   ],
   "projects": [
     {
-      "title": "AnimeRacer",
-      "description": "A cel-shaded street racer built for fun and practice in C++17 and OpenGL.",
+      "title": "Aquarium",
+      "description": "A vast across the sea and ocean, you will find the creatures you once know or never known.",
       "image": "",
-      "link": "https://github.com/TangsangR/AnimeRacer",
+      "link": "https://github.com/TangsangR/Aquarium",
       "tags": [
-        "C++",
-        "OpenGL",
-        "Game Dev"
+        "JavaScript",
+        "Vite",
+        "WebApp"
       ]
     },
     {
@@ -96,6 +96,17 @@
         "JavaScript",
         "Realtime",
         "Web App"
+      ]
+    },
+    {
+      "title": "AnimeRacer",
+      "description": "A cel-shaded street racer built for fun and practice in C++17 and OpenGL.",
+      "image": "",
+      "link": "https://github.com/TangsangR/AnimeRacer",
+      "tags": [
+        "C++",
+        "OpenGL",
+        "Game Dev"
       ]
     },
     {
