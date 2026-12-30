@@ -66,6 +66,17 @@
   ],
   "projects": [
     {
+      "title": "Snake Royale",
+      "description": "How about a snake game with battle royale",
+      "image": "",
+      "link": "https://github.com/tangsangR/Snake_royale",
+      "tags": [
+        "cpp",
+        "raylib",
+        "multiplayer"
+      ]
+    },
+    {
       "title": "Aquarium",
       "description": "A vast across the sea and ocean, you will find the creatures you once know or never known.",
       "image": "",
